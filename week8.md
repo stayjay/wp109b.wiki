@@ -1,0 +1,68 @@
+JavaScript 基礎
+
+JavaScript 使用保留關鍵字var來聲明變量。變量必須有唯一的名稱。
+
+分號；
+分號分隔 JavaScript 語句。
+
+在每個可執行語句的末尾添加一個分號：
+
+var a, b, c;     // Declare 3 variables
+a = 5;           // Assign the value 5 to a
+b = 6;           // Assign the value 6 to b
+c = a + b;       // Assign the sum of a and b to c
+當用分號分隔時，允許在一行上有多條語句：
+
+a = 5; b = 6; c = a + b;
+
+JavaScript 忽略多個空格。您可以在腳本中添加空白以使其更具可讀性。
+
+以下幾行是等效的：
+
+var person = "Hege";
+var person="Hege";
+
+JavaScript 關鍵字
+JavaScript 語句通常以關鍵字開頭， 以標識要執行的 JavaScript 操作。
+
+訪問我們的保留字參考以查看JavaScript 關鍵字的完整列表 。
+
+以下是您將在本教程中學到的一些關鍵字的列表：
+
+關鍵詞	描述
+break	終止一個開關或一個循環
+continue	跳出循環並從頂部開始
+debugger	停止執行 JavaScript，並調用（如果可用）調試函數
+do ... while	執行語句塊，並在條件為真時重複語句塊
+for	標記要執行的語句塊，只要條件為真
+function	聲明一個函數
+if ... else	根據條件標記要執行的語句塊
+return	退出函數
+switch	標記要執行的語句塊，視不同情況而定
+try ... catch	對語句塊實現錯誤處理
+var	聲明一個變量
+
+JavaScript 標識符
+標識符是名稱。
+
+在 JavaScript 中，標識符用於命名變量（以及關鍵字、函數和標籤）。
+
+在大多數編程語言中，合法名稱的規則大體相同。
+
+在 JavaScript 中，第一個字符必須是字母、下劃線 (_) 或美元符號 ($)。
+
+後續字符可能是字母、數字、下劃線或美元符號。
+
+單行註釋
+單行註釋以//
+
+多行註釋
+多行註釋/*以 */
+
+
+var
+宣告一個可隨意更改其內容的變數
+let
+宣告一個可隨意更改其內容的區塊區域變數
+const
+宣告一個只可讀取的不可變常數
