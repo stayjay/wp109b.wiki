@@ -66,3 +66,68 @@ let
 宣告一個可隨意更改其內容的區塊區域變數
 const
 宣告一個只可讀取的不可變常數
+
+不同種類的循環
+JavaScript 支持不同類型的循環：
+
+for - 多次循環代碼塊
+for/in - 遍歷對象的屬性
+for/of - 遍歷可迭代對象的值
+while - 在指定條件為真時循環代碼塊
+do/while - 在指定條件為真時也循環遍歷代碼塊
+
+ "<br>"=換行
+
+補充
+Document接口表示任何在瀏覽器中載入的網頁，並作為網頁內容的入口，也就是DOM樹。DOM包含樹了像<body>、<table>這樣的元素，以及大量其他元素。它向網頁文檔提供了操作功能，能解決如何獲取頁面的 URL，如何在文檔中創建一個新的元素這樣的問題。
+
+document.getElementById("demo").innerHTML JavaScript必要的
+
+JavaScriptfor/in語句循環遍歷對象的屬性：
+
+句法
+for (key in object) {
+  // 後面的映到前面的
+}
+
+For/Of 循環
+JavaScriptfor/of語句循環遍歷可迭代對象的值。
+
+它允許您循環遍歷可迭代的數據結構，例如數組、字符串、地圖、節點列表等：
+
+<p id="demo"></p>
+
+<script>
+let language = "JavaScript";
+let text = "";
+
+for (let x of language) {
+  text += x + "<br>";
+}
+
+document.getElementById("demo").innerHTML = text;
+
+結果
+J
+a
+v
+a
+S
+c
+r
+i
+p
+t
+
+While 循環
+while只要指定的條件為真，循環就會循環執行代碼塊。
+
+Do/While 循環
+該do/while循環是while循環的一個變種。這個循環將執行一次代碼塊，在檢查條件是否為真之前，只要條件為真，它就會重複循環。
+
+句法
+do {
+  // code block to be executed
+}
+while (condition);
+
