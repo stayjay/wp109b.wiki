@@ -104,44 +104,6 @@ DOM HTML tree
 使用 HTML DOM，可以通過 JavaScript 訪問節點樹中的所有節點。
 
 可以創建新節點，並且可以修改或刪除所有節點。
-
-節點關係
-節點樹中的節點相互之間具有層次關係。
-
-術語父、子和兄弟用於描述關係。
-
-在節點樹中，頂部節點稱為根（或根節點）
-每個節點只有一個父節點，除了根節點（沒有父節點）
-一個節點可以有多個子節點
-兄弟姐妹（兄弟或姐妹）是具有相同父級的節點
-<html>
-
-  <head>
-    <title>DOM Tutorial</title>
-  </head>
-
-  <body>
-    <h1>DOM Lesson one</h1>
-    <p>Hello world!</p>
-  </body>
-
-</html>
-節點樹
-從上面的 HTML 中，您可以閱讀：
-
-<html> 是根節點
-<html> 沒有父母
-<html>是的父<head>和<body>
-<head> 是第一個孩子 <html>
-<body> 是最後一個孩子 <html>
-和：
-
-<head> 有一個孩子： <title>
-<title> 有一個孩子（一個文本節點）：“DOM 教程”
-<body>有兩個孩子：<h1>和<p>
-<h1 有一個孩子：“DOM 第一課”
- 
-
 HTMLCollection 對象
 該getElementsByTagName()方法返回一個HTMLCollection對象。
 
