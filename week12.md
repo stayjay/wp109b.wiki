@@ -139,9 +139,9 @@ DOM HTML tree
 <head> 有一個孩子： <title>
 <title> 有一個孩子（一個文本節點）：“DOM 教程”
 <body>有兩個孩子：<h1>和<p>
-<h1> 有一個孩子：“DOM 第一課”
+<h1 有一個孩子：“DOM 第一課”
 <p> 有一個孩子：“世界你好！”
-<h1>並且<p>是兄弟姐妹
+<h1並且<p>是兄弟姐妹
 
 HTMLCollection 對象
 該getElementsByTagName()方法返回一個HTMLCollection對象。
