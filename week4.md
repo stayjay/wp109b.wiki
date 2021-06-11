@@ -344,3 +344,4 @@ transition-duration
 transition-property
 transition-timing-function
 ```
+# 筆記中的文章與程式碼均引用了[w3schools](https://www.w3schools.com/css/default.asp)
