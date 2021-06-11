@@ -19,10 +19,10 @@ href屬性
 
 更大的標題
 每個HTML標題都有一個默認大小。但是，可以style使用CSSfont-size屬性使用屬性指定任何標題的大小：
-
+ˋˋˋhtml
 例子
 <h1 style="font-size:60px;">標題 1</h1>
-
+ˋˋˋ
 更大的標題
 每個HTML標題都有一個默認大小。但是，可以style使用CSSfont-size屬性使用屬性指定任何標題的大小：
 
