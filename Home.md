@@ -3,3 +3,6 @@
  html[第二周](https://github.com/stayjay/wp109b/wiki/week2)<p>
 css[第三周](https://github.com/stayjay/wp109b/wiki/week3)<p>
 css2.0[第四周](https://github.com/stayjay/wp109b/wiki/week4)<p>
+JavaScript[第五周](https://github.com/stayjay/wp109b/wiki/week5)<p>
+JavaScript2.0[第八周](https://github.com/stayjay/wp109b/wiki/week8)<p>
+JavaScript函數[第九周](https://github.com/stayjay/wp109b/wiki/week9)<p>
