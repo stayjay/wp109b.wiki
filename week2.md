@@ -293,3 +293,4 @@ HTML<input>元素是最常用的表單元素。
 <form action="/action_page.php" novalidate>
 [HTML.表格總](https://www.w3schools.com/html/html_forms.asp)
 ```
+# 筆記中的文章與程式碼均引用了[w3schools.](https://www.w3schools.com/html/default.asp)
