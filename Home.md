@@ -9,3 +9,4 @@ JavaScript函數[第九周](https://github.com/stayjay/wp109b/wiki/week9)<p>
 JavaScript3.0[第十周](https://github.com/stayjay/wp109b/wiki/week10)<p>
 JavaScript4.0[第十一周](https://github.com/stayjay/wp109b/wiki/week11)<p>
 JavaScript5.0[第十二周](https://github.com/stayjay/wp109b/wiki/week12)<p>
+JavaScript應用[第十三周](https://github.com/stayjay/wp109b/wiki/week13)<p>
